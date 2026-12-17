@@ -4,6 +4,16 @@ Fly a mosquito through 100 nights in a bedroom filled with fans, spray, spiders,
 
 Version 3.1.0 runs offline on Android 8.0 or later. It uses Java, OpenGL ES 2.0 and Android Canvas.
 
+## How to beat Night 1
+
+Watch for the red circle. Dash out before the slap, then fly back to the jar. Deliver two drops to clear the night.
+
+[![Night 1 walkthrough showing how to steer, turn the camera, hover, dash and boost](docs/night-one.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/blood-and-slippers/main/docs/night-one.mp4)
+
+[Download the 19-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/blood-and-slippers/main/docs/night-one.mp4)
+
+This demo uses the game's flight logic, 3D models and audio. It's rendered at reduced speed so you can follow the controls.
+
 ## Controls
 
 - Move with the left joystick. Release to hover.
